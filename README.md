@@ -58,10 +58,10 @@ Provisionar, utilizando **Terraform** e a documentação oficial do **AWS Provid
 
 - [X] Definir a versão mínima do provider `hashicorp/aws` em `provider.tf`.
 - [X] Configurar o bloco `provider "aws"` em `provider.tf` apontando `endpoints` para o Floci, com região e credenciais fictícias de desenvolvimento.
-- [ ] Declarar variáveis base em `variables.tf` (região, nome do projeto, ambiente, blocos CIDR, porta do banco) com blocos `validation` para evitar CIDRs inválidos.
-- [ ] Definir tags padrão e prefixos de nomenclatura em `locals.tf`.
-- [ ] Preencher os valores iniciais de desenvolvimento em `terraform.tfvars`.
-- [ ] **Validação:** Rodar `terraform init` e `terraform validate` dentro de `envs/dev`.
+- [X] Declarar variáveis base em `variables.tf` (região, nome do projeto, ambiente, blocos CIDR, porta do banco) com blocos `validation` para evitar CIDRs inválidos.
+- [X] Definir tags padrão e prefixos de nomenclatura em `locals.tf`.
+- [X] Preencher os valores iniciais de desenvolvimento em `terraform.tfvars`.
+- [X] **Validação:** Rodar `terraform init` e `terraform validate` dentro de `envs/dev`.
 
 **Onde consultar na documentação oficial:**
 
